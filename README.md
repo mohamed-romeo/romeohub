@@ -97,14 +97,6 @@ The original source of this project was never kept: the site was built and publi
 
 ---
 
-## Status
-
-Implemented here: the catalogue, per-repository pages, category pages, search, the count line, the about page, the design and the Arabic copy.
-
-Not ported: the five `rh-*` scripts. On the live site they (a) pull fresh repositories from GitHub's search API into their category with a 15-minute cache, (b) regroup the cards into the owner's fixed section list, (c) promote new topics to sections, (d) render repo pages for cards with no generated page, and (e) fade pages in. They are kept in `recovered/site/assets/` as evidence; re-attaching them to this React app would mean rewriting them against the new DOM, which was not done.
-
----
-
 ## Known limitations
 
 - **This is a reconstruction, not the original project.** The behaviour matches the live site closely; the code does not.
@@ -114,6 +106,14 @@ Not ported: the five `rh-*` scripts. On the live site they (a) pull fresh reposi
 - Repository descriptions are written by the owner; this repository does not re-license the third-party projects it describes.
 
 Deployment captured: `89acda56-0e0c-4e59-bca4-f61ad98de063`, production, 10 December 2026.
+
+## Status
+
+Implemented here: the catalogue, per-repository pages, category pages, search, the count line, the about page, the design and the Arabic copy.
+
+Not ported: the five `rh-*` scripts. On the live site they (a) pull fresh repositories from GitHub's search API into their category with a 15-minute cache, (b) regroup the cards into the owner's fixed section list, (c) promote new topics to sections, (d) render repo pages for cards with no generated page, and (e) fade pages in. They are kept in `recovered/site/assets/` as evidence; re-attaching them to this React app would mean rewriting them against the new DOM, which was not done.
+
+---
 
 ## Why these choices
 
