@@ -2,7 +2,9 @@
 
 An Arabic catalogue of open-source GitHub repositories that people are actually talking about right now. Instead of collecting everything, it picks: every repository gets a one-line Arabic explanation, a longer Arabic summary, its language, stars, last update, topics and install command, and a page of its own.
 
-Live: https://romeohub.pages.dev — tagline: "Discover the standout before everyone else does."
+## Live
+
+https://romeohub.pages.dev — tagline: "Discover the standout before everyone else does."
 
 ## Screenshots
 
@@ -20,18 +22,18 @@ The site is Arabic and right-to-left. This README is in English so the code and 
 
 ---
 
-## What it is
+## What it does
 
 - **156 repositories** in the bundled data, in nine categories: open apps, vibe coding and skills, agents and assistants, dev tools, models and local inference, learning and references, web and mobile, security and privacy, data and databases.
 - **A page per repository** (`/repo/<slug>`) with what it is, why it matters, the facts (owner, stars, last update, language, licence, topics) and how to install it; plus a page per category (`/cat/<section>`) and an about page.
 - **Search** by repository name, owner, one-liner or a word from the longer summary.
 - **Dark by default** with a warm brown palette and an Arabic Kufi heading face; RTL throughout.
 
-The live site shows more than the 156 baked repositories, because its enhancement scripts pull fresh ones from GitHub's search API at runtime (205 on the day this was captured, with 168 currently listed). This project does not reimplement that fill — see [What is implemented](#what-is-implemented-and-what-is-not).
+The live site shows more than the 156 baked repositories, because its enhancement scripts pull fresh ones from GitHub's search API at runtime (205 on the day this was captured, with 168 currently listed). This project does not reimplement that fill — see [What is implemented](#status).
 
 ---
 
-## How it is built
+## Stack
 
 A **Vite + React single-page app**, no other runtime.
 
@@ -60,7 +62,7 @@ recovered/                the shipped site as evidence (see below)
 docs/screenshots/         the screenshots in this README
 ```
 
-### Run it
+## How to run it
 
 ```bash
 npm install
@@ -73,7 +75,7 @@ The build is verified: `npm install` and `npm run build` both pass and produce `
 
 ---
 
-## Provenance: what is original, what is reconstructed
+## What is original and what is reconstructed
 
 The original source of this project was never kept: the site was built and published straight to Cloudflare, without a repository. Everything here was rebuilt from a **restore package captured on 11 December 2026** from the production deployment `89acda56` of the `romeohub` Pages project (348 files, verified against the live host when captured).
 
@@ -95,13 +97,23 @@ The original source of this project was never kept: the site was built and publi
 
 ---
 
-## What is implemented, and what is not
+## Status
 
 Implemented here: the catalogue, per-repository pages, category pages, search, the count line, the about page, the design and the Arabic copy.
 
 Not ported: the five `rh-*` scripts. On the live site they (a) pull fresh repositories from GitHub's search API into their category with a 15-minute cache, (b) regroup the cards into the owner's fixed section list, (c) promote new topics to sections, (d) render repo pages for cards with no generated page, and (e) fade pages in. They are kept in `recovered/site/assets/` as evidence; re-attaching them to this React app would mean rewriting them against the new DOM, which was not done.
 
 ---
+
+## Known limitations
+
+- **This is a reconstruction, not the original project.** The behaviour matches the live site closely; the code does not.
+- **The dynamic layer is missing** (see above), so this build always shows the baked 156 repositories.
+- **The data is a snapshot.** Stars, dates and the repository list are as of December 2026, so they go stale.
+- **Known broken assets on the live site** when it was captured: a missing 512 icon, a misnamed font file, and an unused old `app.js` that is still uploaded.
+- Repository descriptions are written by the owner; this repository does not re-license the third-party projects it describes.
+
+Deployment captured: `89acda56-0e0c-4e59-bca4-f61ad98de063`, production, 10 December 2026.
 
 ## Why these choices
 
@@ -111,13 +123,3 @@ Not ported: the five `rh-*` scripts. On the live site they (a) pull fresh reposi
 - **Dark-first, warm palette.** The catalogue is read in the evening, on a phone; a dark warm-brown surface with a single accent keeps 156 cards calm.
 
 ---
-
-## Honest limitations
-
-- **This is a reconstruction, not the original project.** The behaviour matches the live site closely; the code does not.
-- **The dynamic layer is missing** (see above), so this build always shows the baked 156 repositories.
-- **The data is a snapshot.** Stars, dates and the repository list are as of December 2026, so they go stale.
-- **Known broken assets on the live site** when it was captured: a missing 512 icon, a misnamed font file, and an unused old `app.js` that is still uploaded.
-- Repository descriptions are written by the owner; this repository does not re-license the third-party projects it describes.
-
-Deployment captured: `89acda56-0e0c-4e59-bca4-f61ad98de063`, production, 10 December 2026.
