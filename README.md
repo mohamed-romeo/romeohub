@@ -1,8 +1,8 @@
-# Romeo Hub — روميو هب
+# Romeo Hub
 
 An Arabic catalogue of open-source GitHub repositories that people are actually talking about right now. Instead of collecting everything, it picks: every repository gets a one-line Arabic explanation, a longer Arabic summary, its language, stars, last update, topics and install command, and a page of its own.
 
-Live: https://romeohub.pages.dev — tagline: «اكتشف المميز.. قبل أن يعرفه الجميع.»
+Live: https://romeohub.pages.dev — tagline: "Discover the standout before everyone else does."
 
 ![Home — screenshot of the live site](docs/screenshots/home.png)
 
@@ -18,7 +18,7 @@ The site is Arabic and right-to-left. This README is in English so the code and 
 
 ## What it is
 
-- **156 repositories** in the bundled data, in nine categories: تطبيقات مفتوحة (open apps), فايب كودينج وسكيلز, وكلاء ومساعدين (agents), أدوات مطورين (dev tools), موديلات وتشغيل محلي (models and local inference), تعلم ومراجع (learning), ويب وموبايل, أمن وخصوصية, داتا وقواعد بيانات.
+- **156 repositories** in the bundled data, in nine categories: open apps, vibe coding and skills, agents and assistants, dev tools, models and local inference, learning and references, web and mobile, security and privacy, data and databases.
 - **A page per repository** (`/repo/<slug>`) with what it is, why it matters, the facts (owner, stars, last update, language, licence, topics) and how to install it; plus a page per category (`/cat/<section>`) and an about page.
 - **Search** by repository name, owner, one-liner or a word from the longer summary.
 - **Dark by default** with a warm brown palette and an Arabic Kufi heading face; RTL throughout.
