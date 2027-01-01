@@ -1,0 +1,30 @@
+{
+ "name": "روميو هب",
+ "short_name": "روميو هب",
+ "lang": "ar",
+ "dir": "rtl",
+ "description": "اكتشف المميز.. قبل أن يعرفه الجميع.",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#14120F",
+ "theme_color": "#14120F",
+ "icons": [
+  {
+   "src": "/brand/icon-32.png",
+   "sizes": "32x32",
+   "type": "image/png"
+  },
+  {
+   "src": "/brand/icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "/brand/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
