@@ -4,9 +4,13 @@ An Arabic catalogue of open-source GitHub repositories that people are actually 
 
 Live: https://romeohub.pages.dev — tagline: "Discover the standout before everyone else does."
 
-![Home — screenshot of the live site](docs/screenshots/home.png)
+## Screenshots
 
-*Screenshots in this README are of the live site at romeohub.pages.dev, not of this rebuilt project. The rebuild is not visually verified - see the limitations below.*
+![The home page at desktop width](docs/screenshots/home-desktop.png)
+
+![The home page at phone width](docs/screenshots/home-mobile.png)
+
+*Every picture in this README is of the live site at romeohub.pages.dev, captured on 1 January 2027 - not of this rebuilt project. The rebuild is not visually verified; see the limitations below.*
 
 ![A category page — live site](docs/screenshots/category.png)
 
